@@ -12,3 +12,8 @@ Langkah-langkah Pengerjaan
 ![image](https://user-images.githubusercontent.com/62322069/84522608-25dc7980-ad01-11ea-9e98-125f4cec67e8.png)
 
 2. Selanjutnya, letakan File di folder XAMPP - htdocs - nama folder (LATIHAN1) seperti dibawah
+
+![image](https://user-images.githubusercontent.com/62322069/84522756-6936e800-ad01-11ea-892f-7204950c08fc.png)
+
+3. Setelah itu, buka file di browser dan jalankan di broswer : localhost/LATIHAN1/formmhs.html ( sesuai nama folder dan nama file html)
+
