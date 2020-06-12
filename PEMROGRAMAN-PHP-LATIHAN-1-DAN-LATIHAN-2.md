@@ -17,3 +17,7 @@ Langkah-langkah Pengerjaan
 
 3. Setelah itu, buka file di browser dan jalankan di broswer : localhost/LATIHAN1/formmhs.html ( sesuai nama folder dan nama file html)
 
+![image](https://user-images.githubusercontent.com/62322069/84523172-13167480-ad02-11ea-94ce-ef36c5f8f851.png)
+
+4. Maka,hasil tampilan nya menjadi seperti gambar berikut
+
