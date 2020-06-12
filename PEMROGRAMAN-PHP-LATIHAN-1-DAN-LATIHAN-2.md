@@ -1,0 +1,10 @@
+NAMA : TIA SUSANTI
+NIM  : 1800016130
+KELAS MATKUL TEKWEB : C
+KELAS PRAKTIKUM TEKWEB : C
+
+LAPORAN LATIHAN 1 DAN LATIHAN 2
+
+Langkah-langkah Pengerjaan
+
+1. Pertama jalankan Apache dan Mysql di XAMPP
