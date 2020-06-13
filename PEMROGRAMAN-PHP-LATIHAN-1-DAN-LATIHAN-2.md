@@ -11,11 +11,11 @@ Langkah-langkah Pengerjaan
 
 ![image](https://user-images.githubusercontent.com/62322069/84522608-25dc7980-ad01-11ea-9e98-125f4cec67e8.png)
 
-2. Selanjutnya,buat folder di c:\xampp\htdocs dengan nama folder "LATIHAN1" dan "LATIHAN2"
+2. Selanjutnya, buat folder di local c:\xampp\htdocs dengan nama folder "LATIHAN1" dan "LATIHAN2"
 
 ![image](https://user-images.githubusercontent.com/62322069/84561340-c1a7cd00-ad75-11ea-96e8-d3eb6d657d51.png)
 
-3. Setelah itu, coding di notepadd++ pada latihan 1
+3. Setelah itu, coding di notepadd++ pada latihan 1 
 
 - mhs.html
 
@@ -39,11 +39,11 @@ Langkah-langkah Pengerjaan
 
 ![image](https://user-images.githubusercontent.com/62322069/84561970-ebafbe00-ad7a-11ea-8c16-ddbcbf64a2da.png)
 
-7. Setelah isi data lalu bisa di kirim dan akan muncul seperti gambar dibawah ini, jika ingin kembali maka bisa mengklik "BACK"
+7. Setelah isi data kemudian bisa di kirim dan akan muncul seperti gambar dibawah ini, jika ingin kembali maka bisa mengklik "BACK"
 
 ![image](https://user-images.githubusercontent.com/62322069/84561990-14d04e80-ad7b-11ea-9dbd-a90ccd674f30.png)
 
-8. Kemudian, coding di notepadd++ pada latihan 2
+8. Selanjutnya, coding di notepadd++ pada latihan 2
 
 - formmhs.html
 
@@ -67,7 +67,7 @@ Langkah-langkah Pengerjaan
 
 ![image](https://user-images.githubusercontent.com/62322069/84561771-71cb0500-ad79-11ea-8933-6b622f29438d.png)
 
-12. Setelah isi data lalu bisa di kirim dan akan muncul seperti gambar dibawah ini, jika ingin kembali maka bisa mengklik "BACK"
+12. Setelah isi data kemudian bisa di kirim dan akan muncul seperti gambar dibawah ini, jika ingin kembali maka bisa mengklik "BACK"
 
 ![image](https://user-images.githubusercontent.com/62322069/84561803-ae96fc00-ad79-11ea-920b-e6263fe9bd83.png)
 
