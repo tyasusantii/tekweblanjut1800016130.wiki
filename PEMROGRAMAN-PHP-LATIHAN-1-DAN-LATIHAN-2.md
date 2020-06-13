@@ -13,6 +13,8 @@ Langkah-langkah Pengerjaan
 
 2. Selanjutnya,buat folder di c:\xampp\htdocs dengan nama folder "LATIHAN1" dan "LATIHAN2"
 
+![image](https://user-images.githubusercontent.com/62322069/84561340-c1a7cd00-ad75-11ea-96e8-d3eb6d657d51.png)
+
 3. Setelah itu, coding di notepadd++ pada latihan 1
 
 - mhs.html
