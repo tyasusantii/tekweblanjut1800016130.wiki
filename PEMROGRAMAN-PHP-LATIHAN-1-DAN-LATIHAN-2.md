@@ -63,6 +63,9 @@ Langkah-langkah Pengerjaan
 
 12. Setelah isi data lalu bisa di kirim dan akan muncul seperti gambar dibawah ini, jika ingin kembali maka bisa mengklik "BACK"
 
+![image](https://user-images.githubusercontent.com/62322069/84561803-ae96fc00-ad79-11ea-920b-e6263fe9bd83.png)
+
+
 
 
 
