@@ -33,8 +33,6 @@ Langkah-langkah Pengerjaan
 
 5. Dan, setelah itu jalankan di browser dengan menuliskan alamat http://localhost/LATIHAN1/mhs.html
 
-![image](https://user-images.githubusercontent.com/62322069/84561577-c0779f80-ad77-11ea-8186-0f0dba1a203b.png)
-
 6. Maka, isi data nya seperti gambar di bawah ini
 
 7. Setelah isi data lalu bisa di kirim dan akan muncul seperti gambar dibawah ini, jika ingin kembali maka bisa mengklik "BACK"
@@ -48,6 +46,8 @@ Langkah-langkah Pengerjaan
 9. Lalu, simpan program di folder LATIHAN2 dengan nama file "formmhs.html" dan "mhs.php"
 
 10. Dan, setelah itu jalankan di browser dengan menuliskan alamat http://localhost/LATIHAN2/formmhs.html
+
+![image](https://user-images.githubusercontent.com/62322069/84561577-c0779f80-ad77-11ea-8186-0f0dba1a203b.png)
 
 11. Maka, isi data nya seperti gambar di bawah ini
 
