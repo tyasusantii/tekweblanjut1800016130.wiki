@@ -59,6 +59,8 @@ Langkah-langkah Pengerjaan
 
 11. Maka, isi data nya seperti gambar di bawah ini
 
+![image](https://user-images.githubusercontent.com/62322069/84561771-71cb0500-ad79-11ea-8933-6b622f29438d.png)
+
 12. Setelah isi data lalu bisa di kirim dan akan muncul seperti gambar dibawah ini, jika ingin kembali maka bisa mengklik "BACK"
 
 
