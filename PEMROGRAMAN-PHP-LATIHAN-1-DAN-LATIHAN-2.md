@@ -37,6 +37,8 @@ Langkah-langkah Pengerjaan
 
 6. Maka, isi data nya seperti gambar di bawah ini
 
+![image](https://user-images.githubusercontent.com/62322069/84561970-ebafbe00-ad7a-11ea-8c16-ddbcbf64a2da.png)
+
 7. Setelah isi data lalu bisa di kirim dan akan muncul seperti gambar dibawah ini, jika ingin kembali maka bisa mengklik "BACK"
 
 8. Kemudian, coding di notepadd++ pada latihan 2
