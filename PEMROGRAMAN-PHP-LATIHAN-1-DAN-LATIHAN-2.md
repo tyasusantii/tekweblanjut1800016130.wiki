@@ -45,6 +45,8 @@ Langkah-langkah Pengerjaan
 
 - mhs.php
 
+![image](https://user-images.githubusercontent.com/62322069/84561679-b609d580-ad78-11ea-8d0a-1d2a7012c2da.png)
+
 9. Lalu, simpan program di folder LATIHAN2 dengan nama file "formmhs.html" dan "mhs.php"
 
 10. Dan, setelah itu jalankan di browser dengan menuliskan alamat http://localhost/LATIHAN2/formmhs.html
