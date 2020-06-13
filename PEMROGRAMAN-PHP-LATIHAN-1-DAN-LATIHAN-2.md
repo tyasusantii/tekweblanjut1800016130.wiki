@@ -33,6 +33,8 @@ Langkah-langkah Pengerjaan
 
 5. Dan, setelah itu jalankan di browser dengan menuliskan alamat http://localhost/LATIHAN1/mhs.html
 
+![image](https://user-images.githubusercontent.com/62322069/84561954-befba680-ad7a-11ea-89e8-b3254fa48b95.png)
+
 6. Maka, isi data nya seperti gambar di bawah ini
 
 7. Setelah isi data lalu bisa di kirim dan akan muncul seperti gambar dibawah ini, jika ingin kembali maka bisa mengklik "BACK"
