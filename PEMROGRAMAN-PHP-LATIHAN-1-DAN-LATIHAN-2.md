@@ -19,6 +19,8 @@ Langkah-langkah Pengerjaan
 
 - mhs.html
 
+![image](https://user-images.githubusercontent.com/62322069/84561428-7510c180-ad76-11ea-9778-76c59d9d8bdd.png)
+
 - output.php
 
 4. Lalu, simpan program di folder LATIHAN1 dengan nama file "mhs.html" dan "output.php"
