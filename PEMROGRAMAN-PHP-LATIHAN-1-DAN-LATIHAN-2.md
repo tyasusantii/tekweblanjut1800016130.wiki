@@ -11,13 +11,38 @@ Langkah-langkah Pengerjaan
 
 ![image](https://user-images.githubusercontent.com/62322069/84522608-25dc7980-ad01-11ea-9e98-125f4cec67e8.png)
 
-2. Selanjutnya, letakan File di folder XAMPP - htdocs - nama folder (LATIHAN1) seperti dibawah
+2. Selanjutnya,buat folder di c:\xampp\htdocs dengan nama folder "LATIHAN1" dan "LATIHAN2"
 
-![image](https://user-images.githubusercontent.com/62322069/84522756-6936e800-ad01-11ea-892f-7204950c08fc.png)
+3. Setelah itu, coding di notepadd++ pada latihan 1
 
-3. Setelah itu, buka file di browser dan jalankan di broswer : localhost/LATIHAN1/formmhs.html ( sesuai nama folder dan nama file html)
+- mhs.html
 
-![image](https://user-images.githubusercontent.com/62322069/84523172-13167480-ad02-11ea-94ce-ef36c5f8f851.png)
+- output.php
 
-4. Maka,hasil tampilan nya menjadi seperti gambar berikut
+4. Lalu, simpan program di folder LATIHAN1 dengan nama file "mhs.html" dan "output.php"
+
+5. Dan, setelah itu jalankan di browser dengan menuliskan alamat http://localhost/LATIHAN1/mhs.html
+
+6. Maka, isi data nya seperti gambar di bawah ini
+
+7. Setelah isi data lalu bisa di kirim dan akan muncul seperti gambar dibawah ini, jika ingin kembali maka bisa mengklik "BACK"
+
+8. Kemudian, coding di notepadd++ pada latihan 2
+
+- formmhs.html
+
+- mhs.php
+
+9. Lalu, simpan program di folder LATIHAN2 dengan nama file "formmhs.html" dan "mhs.php"
+
+10. Dan, setelah itu jalankan di browser dengan menuliskan alamat http://localhost/LATIHAN2/formmhs.html
+
+11. Maka, isi data nya seperti gambar di bawah ini
+
+12. Setelah isi data lalu bisa di kirim dan akan muncul seperti gambar dibawah ini, jika ingin kembali maka bisa mengklik "BACK"
+
+
+
+
+
 
