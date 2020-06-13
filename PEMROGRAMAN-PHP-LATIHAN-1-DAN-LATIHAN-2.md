@@ -41,6 +41,8 @@ Langkah-langkah Pengerjaan
 
 7. Setelah isi data lalu bisa di kirim dan akan muncul seperti gambar dibawah ini, jika ingin kembali maka bisa mengklik "BACK"
 
+![image](https://user-images.githubusercontent.com/62322069/84561990-14d04e80-ad7b-11ea-9dbd-a90ccd674f30.png)
+
 8. Kemudian, coding di notepadd++ pada latihan 2
 
 - formmhs.html
