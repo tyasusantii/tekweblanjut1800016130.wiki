@@ -25,6 +25,8 @@ Langkah-langkah Pengerjaan
 
 ![image](https://user-images.githubusercontent.com/62322069/84561460-cae56980-ad76-11ea-8e2e-a2d8e61ea440.png)
 
+![image](https://user-images.githubusercontent.com/62322069/84561491-1d268a80-ad77-11ea-9e4d-616c04742074.png)
+
 4. Lalu, simpan program di folder LATIHAN1 dengan nama file "mhs.html" dan "output.php"
 
 5. Dan, setelah itu jalankan di browser dengan menuliskan alamat http://localhost/LATIHAN1/mhs.html
