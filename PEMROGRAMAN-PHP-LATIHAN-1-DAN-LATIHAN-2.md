@@ -68,7 +68,7 @@ Langkah-langkah pengerjaan : PEMROGRAMAN PHP LATIHAN 1 DAN LATIHAN 2
 
 13. Dan, yang terakhir jangan lupa untuk push ke Github
 
-
+![image](https://user-images.githubusercontent.com/62322069/84586824-b079c180-ae44-11ea-8162-0d0389b2d7e7.png)
 
 
 
