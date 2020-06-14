@@ -66,6 +66,10 @@ Langkah-langkah pengerjaan : PEMROGRAMAN PHP LATIHAN 1 DAN LATIHAN 2
 
 ![image](https://user-images.githubusercontent.com/62322069/84561803-ae96fc00-ad79-11ea-920b-e6263fe9bd83.png)
 
+13. Dan, yang terakhir jangan lupa untuk push ke Github
+
+
+
 
 
 
