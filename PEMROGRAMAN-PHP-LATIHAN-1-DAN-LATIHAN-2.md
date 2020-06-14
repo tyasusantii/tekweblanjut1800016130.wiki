@@ -1,6 +1,6 @@
 TIA SUSANTI 1800016130 / TEKWEB LANJUT C / KELAS PRAKTIKUM TEKWEB LANJUT C
 
-Langkah-langkah pengerjaan : PEMROGRAMAN PHP LATIHAN 1 DAN LATIHAN 2
+Langkah-langkah pengerjaan : PEMROGRAMAN PHP 
 
 1. Pertama jalankan Apache dan Mysql di XAMPP
 
